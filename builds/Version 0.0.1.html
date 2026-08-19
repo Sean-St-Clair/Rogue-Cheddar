@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>🤠🧀</title>
+	<style>
+		* {
+			margin: 0px;
+			border: 0px;
+			padding: 0px;
+			overflow: hidden;
+		}
+
+		#drawCanvas {
+			background-color: cyan;
+		}
+	</style>
+</head>
+
+<body>
+	<canvas id="drawCanvas"></canvas>
+
+	<!-- Elements -->
+	<script formerSrc="javascript/elements/canvas.js">
+		// Sean St. Clair
+
+		function resize(canvas) {
+			canvas.width = window.innerWidth
+			canvas.height = window.innerHeight
+		}
+
+		const canvas = document.getElementById("drawCanvas")
+		resize(canvas)
+
+		window.addEventListener("resize", () => { resize(canvas) })
+
+	</script>
+
+	<!-- Main -->
+	<script formerSrc="javascript/main.js">
+		console.log("test")
+	</script>
+</body>
+
+</html>
