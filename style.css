@@ -5,6 +5,10 @@
     overflow: hidden;
 }
 
+.hidden {
+    display: none;
+}
+
 #drawCanvas {
     background-color: cyan;
 }
